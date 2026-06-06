@@ -1,0 +1,178 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --page-bg: #f4f7f6;
+    --text-color: #111827;
+    --surface-bg: #ffffff;
+    --border-color: #d1d5db;
+    --muted-text: #334155;
+    --hover-bg: #e5e7eb;
+}
+
+.dark {
+    --page-bg: #0f172a;
+    --text-color: #f8fafc;
+    --surface-bg: #111827;
+    --border-color: #334155;
+    --muted-text: #cbd5e1;
+    --hover-bg: #1f2937;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--page-bg);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+h2,
+.page-heading {
+    color: var(--text-color) !important;
+}
+
+/* Calendar Container */
+.calendar-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* Calendar */
+#calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    width: 70%;
+}
+
+.day {
+    background-color: var(--surface-bg);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    color: var(--text-color);
+}
+
+.day:hover {
+    background-color: var(--hover-bg);
+}
+
+/* Reminders */
+#reminders {
+    width: 28%;
+    background-color: var(--surface-bg);
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    color: var(--text-color);
+}
+
+/* Habit Section */
+.habit-section {
+    background-color: var(--surface-bg);
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.habit-section h2 {
+    margin-bottom: 15px;
+    color: var(--text-color);
+}
+
+#habit-list {
+    list-style: none;
+}
+
+#habit-list li {
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+#habit-list label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    accent-color: #2563eb;
+}
+
+/* Form controls */
+input[type="text"], input[type="date"], select, button {
+    font-family: inherit;
+}
+
+input[name="habit_name"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--surface-bg);
+    color: var(--text-color);
+    margin-right: 10px;
+}
+
+button[type="submit"] {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.dark a {
+    color: #93c5fd;
+}
+
+.dark input[name="habit_name"] {
+    border-color: #475569;
+}
+
+.dark button[type="submit"] {
+    background-color: #3b82f6;
+}
+
+.dark button[type="submit"]:hover {
+    background-color: #2563eb;
+}
+
+#habit-list li {
+    margin-bottom: 10px;
+}
+
+/* Pie Chart Container */
+#chart-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}

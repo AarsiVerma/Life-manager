@@ -1,0 +1,19 @@
+# Database credentials (sensitive)
+/config/config.local.php
+
+# XAMPP / PHP / Apache
+*.log
+.htaccess
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
